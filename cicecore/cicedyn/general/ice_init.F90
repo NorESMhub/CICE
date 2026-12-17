@@ -1326,6 +1326,7 @@
             restart_age =  .false.
             restart_fy =  .false.
             restart_lvl =  .false.
+            restart_pond_sealvl = .false.
             restart_pond_lvl =  .false.
             restart_pond_topo =  .false.
             restart_snow = .false.
